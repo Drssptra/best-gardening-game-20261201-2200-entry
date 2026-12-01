@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verdant Acres — a gardening game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #234d1e; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: flex-start; justify-content: center; min-height: 100vh; }
+  #wrap { width: min(1280px, 100vw); }
+  canvas { display: block; width: 100%; height: auto; cursor: pointer;
+    image-rendering: auto; background: #bfe8a8; }
+  #help { color: #cfe3b0; font: 13px system-ui, sans-serif; text-align: center;
+    padding: 8px 12px 12px; }
+  #help b { color: #ffe9a8; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="help"><b>Verdant Acres</b> — buy seeds, plant, water, harvest, sell.
+    Tools: <b>1-6</b> seeds · <b>W</b> water · <b>H</b> harvest · <b>X</b> shovel · <b>S</b> spray ·
+    <b>Space</b> end day · <b>M</b> mute. Progress saves in your browser.</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
